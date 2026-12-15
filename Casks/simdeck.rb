@@ -2,8 +2,8 @@
 # kondaurovDev/homebrew-tap as Casks/simdeck.rb. The binary is signed and notarized:
 # the quarantine a cask sets lets it run.
 cask "simdeck" do
-  version "0.5.0"
-  sha256 "01d912cb6c7d9684f4e16e11761dbd50700b28bc4195296ccba71e7a8521a9e9"
+  version "0.6.0"
+  sha256 "a5a0f901f1b461fbb13cbd2f13f3a164bfb4b2242e65855487a5c02843299a8a"
 
   url "https://github.com/kondaurovDev/simdeck/releases/download/v#{version}/simdeck-#{version}-macos-arm64.tar.gz"
   name "simdeck"
